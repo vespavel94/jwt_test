@@ -16,7 +16,7 @@
     "jsonwebtoken": "^8.5.1",
     "moment": "^2.24.0",
     "nedb": "^1.8.0",
-    "nodemon": "^1.19.3",
+    "nodemon": "^3.1.14",
     "solid-communication-foundation": "git+https://gitlab.dev.solidbroker.ru/public-projects/solid-communication-foundation.git",
     "solid-logger": "git+https://gitlab.dev.solidbroker.ru/public-projects/solid-logger.git",
     "uuid": "^3.3.3"
